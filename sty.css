@@ -1,0 +1,125 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body
+{
+    background: linear-gradient(130deg, #7e3588, #1946a7);
+    
+}
+.card
+{
+    width: 90%;
+    max-width: 500px;
+    background: linear-gradient(130deg, #492a9e, #1946a7);
+    color: rgb(241, 69, 164);
+    margin: 100px auto 0px;
+    padding: 60px 55px;
+    border-radius: 40px;
+    text-align: center;
+
+}
+.pow
+{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+
+}
+.pow input{
+    border: 0px;
+    outline: 0px;
+    background: rgb(142, 154, 160);
+    color: rgb(207, 68, 68);
+    padding: 20px 20px;
+    height: 60px;
+    border-radius: 20px;
+    flex: 1;
+    margin-right: 14px;
+    margin-top: 6px;
+    font-size: 18px;
+    cursor: pointer;
+
+
+}
+.pow button{
+    border: 0px;
+    outline: 0px;
+    background: rgb(241, 238, 241);
+    border-radius: 50%;
+    width: 65px;
+    height: 65px;
+    cursor: pointer;
+    transition: 2s;
+}
+.pow button:hover{
+    background: rgb(121, 30, 121);
+    
+}
+.pow button img{
+    width: 20px;
+}
+.weather-icon
+{
+    width: 170px;
+    margin-top: 30px;
+}
+.weather h1
+{
+    font-size: 80px;
+    font-weight: 500;
+
+}
+.weather h2
+{
+    font-size: 45px;
+    font-weight: 400;
+    margin-top: -10px;
+}
+.details
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+    padding: 0 20px;
+    margin-top: 50px;
+}
+.col
+{
+    display: flex ;
+    align-items: center;
+    text-align: right;
+}
+.col img
+{
+    width: 40px;
+    margin-right: 10px;
+}
+.humidity, .wind
+{
+    font-size: 35px;
+    margin-right: -10px;
+}
+.hi
+{
+    font-size: 20px;
+    
+}
+.weather
+{
+    display: none;
+}
+.error
+{
+    margin-left: 10px;
+    color: greenyellow;
+    font-size: 15px;
+    margin-top: 10px;
+    text-align: left;
+    display: none;
+
+}
